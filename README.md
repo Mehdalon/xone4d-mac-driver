@@ -68,8 +68,8 @@ mixer (tone out on USB 7/8, mix back in on USB 7/8), in addition to the buffer o
 
 | USB backend | playback queue (default) | driver reports: latency in + out, safety in + out | measured round trip |
 |---|---|---|---|
-| IOUSBLib, real-time thread (default) | 3 x 40 frames | 16 + 120, 96 + 96 frames | 4.3 to 4.7 ms |
-| IOUSBHost, fallback | 4 x 200 frames | 32 + 800, 512 + 480 frames | 18.6 to 20.2 ms |
+| IOUSBLib, real-time thread (default) | 3 x 40 frames | 16 + 120, 96 + 96 frames | 4.4 to 4.9 ms |
+| IOUSBHost, fallback | 4 x 200 frames | 32 + 800, 512 + 480 frames | 18.6 to 20.3 ms |
 
 ### Tuning and troubleshooting
 

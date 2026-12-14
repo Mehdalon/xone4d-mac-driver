@@ -4,3 +4,9 @@ build-*/
 .DS_Store
 logs*/
 *.log
+*.dSYM/
+out/
+*.driver/
+x4d_harness
+x4d_engine_test
+xone4d-midi
