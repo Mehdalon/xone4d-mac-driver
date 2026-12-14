@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleExecutable</key>
+	<string>Xone4D</string>
+	<key>CFBundleIdentifier</key>
+	<string>org.xone4d.driver</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>Xone4D</string>
+	<key>CFBundlePackageType</key>
+	<string>BNDL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>CFBundleSupportedPlatforms</key>
+	<array>
+		<string>MacOSX</string>
+	</array>
+	<key>LSMinimumSystemVersion</key>
+	<string>11.0</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>MIT License. Protocol knowledge from the Ozzy project, (c) 2024-2025 Marcel Bierling.</string>
+	<key>CFPlugInFactories</key>
+	<dict>
+		<key>6E1C0A54-9D3B-4E57-A1C0-58E4D0F4D001</key>
+		<string>X4D_Create</string>
+	</dict>
+	<key>CFPlugInTypes</key>
+	<dict>
+		<key>443ABAB8-E7B3-491A-B985-BEB9187030DB</key>
+		<array>
+			<string>6E1C0A54-9D3B-4E57-A1C0-58E4D0F4D001</string>
+		</array>
+	</dict>
+	<!-- The driver host is sandboxed. These are the IOKit user clients the plug-in opens on the mixer's two USB
+	     interfaces: the first for IOUSBLib (preferred), the second for IOUSBHost.framework (fallback). -->
+	<key>AudioServerPlugIn_IOKitUserClients</key>
+	<array>
+		<string>AppleUSBHostInterfaceUserClient</string>
+		<string>AppleUSBHostFrameworkInterfaceClient</string>
+		<string>AppleUSBHostDeviceUserClient</string>
+		<string>AppleUSBHostFrameworkDeviceClient</string>
+	</array>
+	<!-- Optional tuning. X4DUsbBackend: auto, IOUSBLib or IOUSBHost. The four numbers: 0 = built-in default.
+	     X4DOutTransfers x X4DOutFrames frames of playback are queued at the mixer (latency);
+	     X4DOutFrames must be a multiple of 20 (20..200), X4DInBytes a multiple of 1024 (1024..4096). -->
+	<key>X4DUsbBackend</key>
+	<string>auto</string>
+	<key>X4DOutTransfers</key>
+	<integer>0</integer>
+	<key>X4DOutFrames</key>
+	<integer>0</integer>
+	<key>X4DInTransfers</key>
+	<integer>0</integer>
+	<key>X4DInBytes</key>
+	<integer>0</integer>
+</dict>
+</plist>

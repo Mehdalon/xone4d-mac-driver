@@ -1,0 +1,8 @@
+Changelog
+
+0.1.0 (unreleased)
+- First version: CoreAudio AudioServerPlugIn (8 in / 8 out, 44.1 and 48 kHz) and a CoreMIDI agent for the
+  Allen & Heath Xone:4D, firmware 1.4.1.
+- Keep a latency-critical activity (NSProcessInfo) while the mixer streams, to stop macOS from running the driver
+  service at background priority when no program does audio I/O. Not yet verified on an installed driver.
+- Log a message when fewer than half the expected capture frames arrive within 2 s.
