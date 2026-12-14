@@ -22,7 +22,6 @@ Not affiliated with Allen & Heath or Ploytec. "Xone" is a trademark of its owner
 - After `./install.sh` the driver becomes the Mac's default input and output device (macOS does this for a new
   audio device). To change it: System Settings > Sound > Output and Input, pick another device. Audio MIDI Setup
   can do the same (right-click a device > Use this device for sound output/input).
-- This repo contains the macOS driver only. Hosts for PS4 and Android exist elsewhere and are not part of it.
 - No ready-made binaries. The build is signed ad hoc, so other people must build from source; a distributable
   download would need an Apple Developer ID and notarisation (see "Signing").
 
